@@ -4,6 +4,15 @@
 #include <ctype.h>
 
 /*
+    ---Alunos:---
+    - Nome: João Pedro Boaretto
+    nUSP: 16876293
+
+    - Nome: Lorena Borges
+    nUSP: 16883652
+*/
+
+/*
 Critérios de ordenação:
     1) cor (ordem alfabética crescente)
     2) l   (crescente)
